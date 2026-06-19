@@ -1,0 +1,167 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  padding: $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.archSection {
+  margin-bottom: $spacing-lg;
+}
+
+.archLabel {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-sm;
+  font-weight: $font-weight-medium;
+}
+
+.archRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6rpx;
+  align-items: flex-end;
+}
+
+.midline {
+  width: 4rpx;
+  height: 48rpx;
+  background: $color-border;
+  margin: 0 8rpx;
+  border-radius: 2rpx;
+  align-self: center;
+}
+
+.tooth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-sm;
+  background: $color-bg-hover;
+  border: 2rpx solid $color-border;
+  transition: all $transition-base;
+}
+
+.toothMolar {
+  width: 52rpx;
+  height: 52rpx;
+}
+
+.toothPremolar {
+  width: 44rpx;
+  height: 44rpx;
+}
+
+.toothCanine {
+  width: 40rpx;
+  height: 48rpx;
+}
+
+.toothIncisor {
+  width: 38rpx;
+  height: 40rpx;
+}
+
+.toothAffected {
+  background: rgba(246, 173, 85, 0.25);
+  border-color: #F6AD55;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.toothNum {
+  font-size: 18rpx;
+  color: $color-text-tertiary;
+  font-weight: $font-weight-medium;
+}
+
+.toothAffected .toothNum {
+  color: #C07830;
+  font-weight: $font-weight-semibold;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(246, 173, 85, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 12rpx 4rpx rgba(246, 173, 85, 0.2);
+  }
+}
+
+.forceSection {
+  margin-top: $spacing-lg;
+  padding-top: $spacing-lg;
+  border-top: 2rpx solid $color-divider;
+}
+
+.forceTitle {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.forceBar {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.forceSide {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.forceLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  min-width: 64rpx;
+  white-space: nowrap;
+}
+
+.forceTrack {
+  flex: 1;
+  height: 24rpx;
+  background: $color-bg-hover;
+  border-radius: $radius-xs;
+  overflow: hidden;
+}
+
+.forceFill {
+  height: 100%;
+  background: linear-gradient(90deg, #F6AD55, #FBD38D);
+  border-radius: $radius-xs;
+  transition: width $transition-slow;
+  min-width: 40rpx;
+}
+
+.forceFillRight {
+  background: linear-gradient(90deg, $color-primary-light, $color-primary);
+}
+
+.forceValue {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  min-width: 100rpx;
+  white-space: nowrap;
+}
+
+.forceNote {
+  margin-top: $spacing-sm;
+  padding: $spacing-sm $spacing-md;
+  background: rgba(237, 137, 54, 0.1);
+  border-radius: $radius-sm;
+  border-left: 6rpx solid $color-warning;
+}
+
+.forceNoteText {
+  font-size: $font-size-sm;
+  color: #C07830;
+  line-height: $line-height-normal;
+}
